@@ -1,0 +1,72 @@
+@layer foil.tokens {
+  :root {
+    --foil-ice: #dde8ee;
+    --foil-frost: #e6eff3;
+    --foil-ink: #121416;
+    --foil-charcoal: #1b1e21;
+    --foil-pitch: #0d0f10;
+    --foil-orange: #f47b20;
+    --foil-orange-bright: #f58a36;
+    --foil-orange-deep: #a8430a;
+    --foil-teal: #2bb3c0;
+    --foil-teal-bright: #3cc4d1;
+    --foil-teal-deep: #0d6e79;
+    --foil-pink: #ec5a8c;
+    --foil-pink-deep: #b02a5c;
+
+    --foil-plain-bg: var(--foil-ice);
+    --foil-plain-fg: var(--foil-ink);
+    --foil-plain-accent: var(--foil-orange-deep);
+    --foil-plain-success: var(--foil-teal-deep);
+    --foil-plain-warning: var(--foil-orange-deep);
+    --foil-plain-danger: var(--foil-pink-deep);
+
+    --foil-contrast-bg: var(--foil-ink);
+    --foil-contrast-fg: var(--foil-frost);
+    --foil-contrast-accent: var(--foil-orange-bright);
+    --foil-contrast-success: var(--foil-teal-bright);
+    --foil-contrast-warning: var(--foil-orange-bright);
+    --foil-contrast-danger: var(--foil-pink);
+
+    --foil-accent-solid: var(--foil-orange);
+    --foil-font-sans: 'Archivo Variable', 'Archivo', 'Helvetica Neue', Arial, sans-serif;
+    --foil-ease-out: cubic-bezier(0.2, 0.9, 0.2, 1);
+  }
+
+  :root[data-theme='dark'] {
+    --foil-plain-bg: var(--foil-charcoal);
+    --foil-plain-fg: var(--foil-frost);
+    --foil-plain-accent: var(--foil-orange-bright);
+    --foil-plain-success: var(--foil-teal-bright);
+    --foil-plain-warning: var(--foil-orange-bright);
+    --foil-plain-danger: var(--foil-pink);
+
+    --foil-contrast-bg: var(--foil-pitch);
+  }
+
+  :root,
+  [data-tone='plain'] {
+    --foil-bg: var(--foil-plain-bg);
+    --foil-fg: var(--foil-plain-fg);
+    --foil-accent: var(--foil-plain-accent);
+    --foil-success: var(--foil-plain-success);
+    --foil-warning: var(--foil-plain-warning);
+    --foil-danger: var(--foil-plain-danger);
+  }
+
+  [data-tone='contrast'] {
+    --foil-bg: var(--foil-contrast-bg);
+    --foil-fg: var(--foil-contrast-fg);
+    --foil-accent: var(--foil-contrast-accent);
+    --foil-success: var(--foil-contrast-success);
+    --foil-warning: var(--foil-contrast-warning);
+    --foil-danger: var(--foil-contrast-danger);
+  }
+
+  :root,
+  [data-tone] {
+    --foil-muted: color-mix(in srgb, var(--foil-fg) 68%, transparent);
+    --foil-line: color-mix(in srgb, var(--foil-fg) 22%, transparent);
+    --foil-raise: color-mix(in srgb, var(--foil-fg) 6%, var(--foil-bg));
+  }
+}
