@@ -1,0 +1,25 @@
+@layer foil.components {
+  .foil-link {
+    color: var(--foil-fg);
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-color: var(--foil-accent);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.2em;
+  }
+
+  .foil-link:hover {
+    color: var(--foil-accent);
+  }
+
+  .foil-link:focus-visible {
+    outline: 2px solid var(--foil-accent);
+    outline-offset: 3px;
+  }
+
+  .foil-link__mark {
+    display: inline-block;
+    margin-inline-start: 0.2em;
+    text-decoration: none;
+  }
+}
