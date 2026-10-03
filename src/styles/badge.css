@@ -1,0 +1,34 @@
+@layer foil.components {
+  .foil-badge {
+    --foil-badge-color: var(--foil-muted);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45em;
+    padding: 0.4em 0.65em;
+    border: 2px solid var(--foil-badge-color);
+    color: var(--foil-fg);
+    font-family: var(--foil-font-sans);
+    font-size: 0.6875rem;
+    font-weight: 800;
+    font-stretch: 112%;
+    line-height: 1;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+
+  .foil-badge[data-status='success'] {
+    --foil-badge-color: var(--foil-success);
+  }
+
+  .foil-badge[data-status='warning'] {
+    --foil-badge-color: var(--foil-warning);
+  }
+
+  .foil-badge[data-status='danger'] {
+    --foil-badge-color: var(--foil-danger);
+  }
+
+  .foil-badge__glyph {
+    color: var(--foil-badge-color);
+  }
+}

@@ -1,0 +1,25 @@
+@layer foil.components {
+  .foil-tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.3em 0.7em;
+    border: 1px solid var(--foil-line);
+    background: var(--foil-raise);
+    color: var(--foil-fg);
+    font-family: var(--foil-font-sans);
+    font-size: 0.8125rem;
+    font-weight: 600;
+    line-height: 1.2;
+    text-decoration: none;
+  }
+
+  a.foil-tag:hover {
+    border-color: var(--foil-accent);
+    color: var(--foil-accent);
+  }
+
+  a.foil-tag:focus-visible {
+    outline: 2px solid var(--foil-accent);
+    outline-offset: 3px;
+  }
+}
