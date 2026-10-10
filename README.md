@@ -1,0 +1,73 @@
+<p align="center"><img src="assets/logo.svg" alt="Foil" width="480" /></p>
+
+# Foil
+
+A small UI kit for building software. Plain CSS tokens and typed React pieces, with no runtime dependencies.
+
+```bash
+pnpm add @giancastle/foil
+```
+
+## Use
+
+Load the styles once, then import the pieces.
+
+```css
+@import '@giancastle/foil/styles.css';
+```
+
+```tsx
+import { Badge, Button, LinkButton, STATUS } from '@giancastle/foil';
+
+<Button onClick={save}>Save</Button>
+<LinkButton href="/docs" variant="outline" size="sm">Docs</LinkButton>
+<Badge status={STATUS.success}>Live</Badge>
+```
+
+The kit does not ship fonts. It asks for Archivo and falls back to the system sans.
+
+## Pieces
+
+| Piece        | What it is                                                        |
+| ------------ | ----------------------------------------------------------------- |
+| `Button`     | A real `button`. Variants solid, outline, ghost. Sizes sm, md, lg |
+| `LinkButton` | A real `a` with the button look                                   |
+| `IconButton` | A square button that requires a `label`                           |
+| `TextLink`   | An inline link, `external` opens a new tab safely                 |
+| `Badge`      | A status with a glyph, so color is never the only signal          |
+| `Tag`        | A label, or a link when it gets an `href`                         |
+
+## How the styles work
+
+Plain CSS, no framework and no CSS in JS.
+
+- **Tokens** are custom properties prefixed `--foil-`. `data-theme="dark"` on the root switches the theme and `data-tone="contrast"` on any element flips a section to the dark plate.
+- **Layers.** Everything lives in `@layer foil.tokens, foil.components`, so any unlayered rule in your app wins without a specificity fight.
+- **One class per piece** (`.foil-button`) and variants as data attributes (`data-variant`, `data-size`), which map one to one to typed props.
+
+With Tailwind, import Foil after it. Layer order follows first appearance, and Foil has to come later than the Tailwind reset.
+
+```css
+@import 'tailwindcss';
+@import '@giancastle/foil/styles.css';
+```
+
+## Structure
+
+```
+src/
+  core/     framework free constants and helpers
+  styles/   tokens and one stylesheet per piece
+  react/    thin adapters, markup and props only
+```
+
+Pieces depend on tokens, never on a color. Behavior lives in `core`, adapters only draw.
+
+## Develop
+
+```bash
+pnpm install
+pnpm validate
+```
+
+`validate` runs format check, lint, typecheck, tests and build. A tag `v*` publishes to npm from CI.
