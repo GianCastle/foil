@@ -1,5 +1,5 @@
 {
-  "name": "@gian.castle/foil",
+  "name": "@giancastle/foil",
   "version": "0.1.0",
   "description": "Foil, a small UI kit for building software. Plain CSS tokens and typed React pieces.",
   "license": "MIT",
