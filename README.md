@@ -5,7 +5,7 @@
 A small UI kit for building software. Plain CSS tokens and typed React pieces, with no runtime dependencies.
 
 ```bash
-pnpm add @giancastle/foil
+pnpm add @gco.c/foil
 ```
 
 ## Use
@@ -13,11 +13,11 @@ pnpm add @giancastle/foil
 Load the styles once, then import the pieces.
 
 ```css
-@import '@giancastle/foil/styles.css';
+@import '@gco.c/foil/styles.css';
 ```
 
 ```tsx
-import { Badge, Button, LinkButton, STATUS } from '@giancastle/foil';
+import { Badge, Button, LinkButton, STATUS } from '@gco.c/foil';
 
 <Button onClick={save}>Save</Button>
 <LinkButton href="/docs" variant="outline" size="sm">Docs</LinkButton>
@@ -49,7 +49,7 @@ With Tailwind, import Foil after it. Layer order follows first appearance, and F
 
 ```css
 @import 'tailwindcss';
-@import '@giancastle/foil/styles.css';
+@import '@gco.c/foil/styles.css';
 ```
 
 ## Structure
