@@ -1,0 +1,32 @@
+@layer foil.components {
+  .foil-card {
+    position: relative;
+    padding: 1.75rem;
+    border: 3px solid var(--foil-fg);
+    background: var(--foil-raise);
+    color: var(--foil-fg);
+    font-family: var(--foil-font-sans);
+  }
+
+  .foil-card:has(> .foil-card__legend) {
+    padding-top: 2.25rem;
+  }
+
+  .foil-card__legend {
+    position: absolute;
+    top: 0;
+    left: 1.5rem;
+    max-width: calc(100% - 3rem);
+    margin: 0;
+    padding: 0.75em 1.1em;
+    translate: 0 -50%;
+    background: var(--foil-fg);
+    color: var(--foil-bg);
+    font-size: 0.75rem;
+    font-weight: 800;
+    font-stretch: 112%;
+    line-height: 1.2;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+}
