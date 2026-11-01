@@ -1,0 +1,24 @@
+@layer foil.components {
+  .foil-inline-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.15em 0.65em;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-weight: 600;
+  }
+
+  .foil-inline-list > li {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65em;
+  }
+
+  .foil-inline-list > li:not(:last-child)::after {
+    content: '';
+    inline-size: 0.32em;
+    block-size: 0.32em;
+    background: var(--foil-accent);
+  }
+}
