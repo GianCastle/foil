@@ -13,6 +13,18 @@
     text-decoration: none;
   }
 
+  .foil-tag[data-variant='solid'] {
+    border-color: var(--foil-fg);
+    background: var(--foil-fg);
+    color: var(--foil-bg);
+  }
+
+  a.foil-tag[data-variant='solid']:hover {
+    border-color: var(--foil-accent);
+    background: var(--foil-accent);
+    color: var(--foil-bg);
+  }
+
   a.foil-tag:hover {
     border-color: var(--foil-accent);
     color: var(--foil-accent);

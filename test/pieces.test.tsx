@@ -73,9 +73,11 @@ describe('Badge', () => {
 
 describe('Tag', () => {
   it('is a label without href and a link with one', () => {
-    expect(renderToStaticMarkup(<Tag>css</Tag>)).toBe('<span class="foil-tag">css</span>');
+    expect(renderToStaticMarkup(<Tag>css</Tag>)).toBe(
+      '<span class="foil-tag" data-variant="soft">css</span>',
+    );
     expect(renderToStaticMarkup(<Tag href="/tags/css/">css</Tag>)).toBe(
-      '<a class="foil-tag" href="/tags/css/">css</a>',
+      '<a class="foil-tag" data-variant="soft" href="/tags/css/">css</a>',
     );
   });
 });

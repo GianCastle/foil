@@ -24,18 +24,21 @@ import { Badge, Button, LinkButton, STATUS } from '@gco.c/foil';
 <Badge status={STATUS.success}>Live</Badge>
 ```
 
-The kit does not ship fonts. It asks for Archivo and falls back to the system sans.
+The kit does not ship fonts. It asks for Archivo and falls back to the system sans. Set `--foil-font-display` to give terms and headings a display face of your own.
 
 ## Pieces
 
-| Piece        | What it is                                                        |
-| ------------ | ----------------------------------------------------------------- |
-| `Button`     | A real `button`. Variants solid, outline, ghost. Sizes sm, md, lg |
-| `LinkButton` | A real `a` with the button look                                   |
-| `IconButton` | A square button that requires a `label`                           |
-| `TextLink`   | An inline link, `external` opens a new tab safely                 |
-| `Badge`      | A status with a glyph, so color is never the only signal          |
-| `Tag`        | A label, or a link when it gets an `href`                         |
+| Piece             | What it is                                                                |
+| ----------------- | ------------------------------------------------------------------------- |
+| `Button`          | A real `button`. Variants solid, outline, ghost. Sizes sm, md, lg         |
+| `LinkButton`      | A real `a` with the button look                                           |
+| `IconButton`      | A square button that requires a `label`                                   |
+| `TextLink`        | An inline link, `external` opens a new tab safely                         |
+| `Badge`           | A status with a glyph, so color is never the only signal                  |
+| `Tag`             | A label, or a link when it gets an `href`                                 |
+| `Card`            | A bordered surface, with an optional `legend` mounted on its top edge     |
+| `DescriptionList` | Term and detail pairs on a real `dl`, stacks when its container is narrow |
+| `InlineList`      | A real list laid out in a line, with a separator between items            |
 
 ## How the styles work
 

@@ -30,6 +30,7 @@
 
     --foil-accent-solid: var(--foil-orange);
     --foil-font-sans: 'Archivo Variable', 'Archivo', 'Helvetica Neue', Arial, sans-serif;
+    --foil-font-display: var(--foil-font-sans);
     --foil-ease-out: cubic-bezier(0.2, 0.9, 0.2, 1);
   }
 

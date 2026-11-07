@@ -13,3 +13,10 @@ export const SIZE = {
 } as const;
 
 export type Size = (typeof SIZE)[keyof typeof SIZE];
+
+export const TAG_VARIANT = {
+  soft: 'soft',
+  solid: 'solid',
+} as const;
+
+export type TagVariant = (typeof TAG_VARIANT)[keyof typeof TAG_VARIANT];
