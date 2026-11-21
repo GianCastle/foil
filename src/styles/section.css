@@ -1,0 +1,16 @@
+@layer foil.components {
+  .foil-section {
+    padding: clamp(3rem, 11vw, 9rem) var(--foil-gutter);
+    background: var(--foil-bg);
+    color: var(--foil-fg);
+  }
+
+  .foil-section[data-size='compact'] {
+    padding-block: clamp(1.75rem, 6vw, 4.5rem);
+  }
+
+  .foil-section__inner {
+    max-width: var(--foil-measure-wide);
+    margin-inline: auto;
+  }
+}
