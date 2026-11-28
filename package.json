@@ -1,6 +1,6 @@
 {
   "name": "@gco.c/foil",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Foil, a small UI kit for building software. Plain CSS tokens and typed React pieces.",
   "license": "MIT",
   "author": "Giancarlos Castillo",
@@ -19,6 +19,10 @@
     ".": {
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js"
+    },
+    "./theme": {
+      "types": "./dist/core/theme.d.ts",
+      "import": "./dist/core/theme.js"
     },
     "./styles.css": "./dist/styles/index.css",
     "./tokens.css": "./dist/styles/tokens.css"

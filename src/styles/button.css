@@ -67,6 +67,10 @@
     font-size: 0.9375rem;
   }
 
+  .foil-button[data-shape='pill'] {
+    border-radius: 999px;
+  }
+
   .foil-button:disabled,
   .foil-button[aria-disabled='true'] {
     opacity: 0.5;

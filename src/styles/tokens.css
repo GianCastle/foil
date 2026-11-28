@@ -32,6 +32,8 @@
     --foil-font-sans: 'Archivo Variable', 'Archivo', 'Helvetica Neue', Arial, sans-serif;
     --foil-font-display: var(--foil-font-sans);
     --foil-ease-out: cubic-bezier(0.2, 0.9, 0.2, 1);
+    --foil-gutter: clamp(1.25rem, 3vw, 2.75rem);
+    --foil-measure-wide: 110rem;
   }
 
   :root[data-theme='dark'] {

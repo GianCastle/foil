@@ -1,10 +1,18 @@
 import { forwardRef, type AnchorHTMLAttributes, type ButtonHTMLAttributes } from 'react';
 import { cx } from '../core/cx.js';
-import { BUTTON_VARIANT, SIZE, type ButtonVariant, type Size } from '../core/variants.js';
+import {
+  BUTTON_SHAPE,
+  BUTTON_VARIANT,
+  SIZE,
+  type ButtonShape,
+  type ButtonVariant,
+  type Size,
+} from '../core/variants.js';
 
 interface ButtonLook {
   variant?: ButtonVariant;
   size?: Size;
+  shape?: ButtonShape;
 }
 
 export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement>, ButtonLook {
@@ -15,6 +23,7 @@ export const Button = forwardRef<HTMLButtonElement, ButtonProps>(function Button
   {
     variant = BUTTON_VARIANT.solid,
     size = SIZE.md,
+    shape = BUTTON_SHAPE.square,
     busy = false,
     type = 'button',
     disabled,
@@ -30,6 +39,7 @@ export const Button = forwardRef<HTMLButtonElement, ButtonProps>(function Button
       className={cx('foil-button', className)}
       data-variant={variant}
       data-size={size}
+      data-shape={shape}
       aria-busy={busy || undefined}
       disabled={disabled || busy}
       {...rest}
@@ -42,7 +52,13 @@ export interface LinkButtonProps extends AnchorHTMLAttributes<HTMLAnchorElement>
 }
 
 export const LinkButton = forwardRef<HTMLAnchorElement, LinkButtonProps>(function LinkButton(
-  { variant = BUTTON_VARIANT.solid, size = SIZE.md, className, ...rest },
+  {
+    variant = BUTTON_VARIANT.solid,
+    size = SIZE.md,
+    shape = BUTTON_SHAPE.square,
+    className,
+    ...rest
+  },
   ref,
 ) {
   return (
@@ -51,6 +67,7 @@ export const LinkButton = forwardRef<HTMLAnchorElement, LinkButtonProps>(functio
       className={cx('foil-button', className)}
       data-variant={variant}
       data-size={size}
+      data-shape={shape}
       {...rest}
     />
   );

@@ -5,7 +5,7 @@ import { Badge, Button, IconButton, LinkButton, STATUS, Tag, TextLink } from '..
 describe('Button', () => {
   it('defaults to a solid medium button that does not submit', () => {
     expect(renderToStaticMarkup(<Button>Save</Button>)).toBe(
-      '<button type="button" class="foil-button" data-variant="solid" data-size="md">Save</button>',
+      '<button type="button" class="foil-button" data-variant="solid" data-size="md" data-shape="square">Save</button>',
     );
   });
 
@@ -30,7 +30,9 @@ describe('LinkButton', () => {
           Docs
         </LinkButton>,
       ),
-    ).toBe('<a class="foil-button" data-variant="outline" data-size="sm" href="/docs">Docs</a>');
+    ).toBe(
+      '<a class="foil-button" data-variant="outline" data-size="sm" data-shape="square" href="/docs">Docs</a>',
+    );
   });
 });
 

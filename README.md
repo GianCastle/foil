@@ -39,6 +39,23 @@ The kit does not ship fonts. It asks for Archivo and falls back to the system sa
 | `Card`            | A bordered surface, with an optional `legend` mounted on its top edge     |
 | `DescriptionList` | Term and detail pairs on a real `dl`, stacks when its container is narrow |
 | `InlineList`      | A real list laid out in a line, with a separator between items            |
+| `Section`         | A page band with tone and size                                            |
+| `Eyebrow`         | The small label above a title, with a slot for a marker                   |
+| `ThemeToggle`     | A button that flips light and dark and remembers the choice               |
+
+## Theme
+
+The theme logic has no React in it, so a static page can use it from a plain script.
+
+```ts
+import { createThemeController, themeInitScript } from '@gco.c/foil/theme';
+
+const theme = createThemeController({ storageKey: 'my-app-theme' });
+theme.toggle();
+theme.subscribe(next => console.log(next));
+```
+
+Put `themeInitScript()` inline in the head to set the stored theme before the first paint.
 
 ## How the styles work
 

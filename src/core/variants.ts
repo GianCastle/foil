@@ -20,3 +20,17 @@ export const TAG_VARIANT = {
 } as const;
 
 export type TagVariant = (typeof TAG_VARIANT)[keyof typeof TAG_VARIANT];
+
+export const BUTTON_SHAPE = {
+  square: 'square',
+  pill: 'pill',
+} as const;
+
+export type ButtonShape = (typeof BUTTON_SHAPE)[keyof typeof BUTTON_SHAPE];
+
+export const SECTION_SIZE = {
+  regular: 'regular',
+  compact: 'compact',
+} as const;
+
+export type SectionSize = (typeof SECTION_SIZE)[keyof typeof SECTION_SIZE];
